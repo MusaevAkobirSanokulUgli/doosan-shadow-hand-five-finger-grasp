@@ -2,9 +2,9 @@
 
 A Doosan M1013 fitted with a five-finger Shadow Hand picks a bottle from a stopped conveyor. The robot lifts only after all five fingers are confirmed in contact.
 
-[![Demo](media/demo.gif)](videos/Doosan_cycle.mp4)
+[![Demo](media/demo.gif)](https://cdn.jsdelivr.net/gh/MusaevAkobirSanokulUgli/doosan-shadow-hand-five-finger-grasp@main/videos/Doosan_cycle.mp4)
 
-**[Watch the full video](videos/Doosan_cycle.mp4)** · [Slow-motion close-up of the five-finger grasp](videos/Five_finger_closeup.mp4)
+**[Watch the full video](https://cdn.jsdelivr.net/gh/MusaevAkobirSanokulUgli/doosan-shadow-hand-five-finger-grasp@main/videos/Doosan_cycle.mp4)** · [Slow-motion close-up of the five-finger grasp](https://cdn.jsdelivr.net/gh/MusaevAkobirSanokulUgli/doosan-shadow-hand-five-finger-grasp@main/videos/Five_finger_closeup.mp4)
 
 ![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-4.5-76B900) ![Python](https://img.shields.io/badge/Python-3-3776AB) ![Validation](https://img.shields.io/badge/validation-simulation-555)
 
