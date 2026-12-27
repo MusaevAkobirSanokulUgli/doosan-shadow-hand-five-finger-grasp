@@ -1,0 +1,115 @@
+{
+  "case": 0,
+  "hand_model": "Shadow Hand, wrist replaced by M1013 flange",
+  "hand_joint_order": [
+    "robot0_FFJ3",
+    "robot0_FFJ2",
+    "robot0_FFJ1",
+    "robot0_FFJ0",
+    "robot0_MFJ3",
+    "robot0_MFJ2",
+    "robot0_MFJ1",
+    "robot0_MFJ0",
+    "robot0_RFJ3",
+    "robot0_RFJ2",
+    "robot0_RFJ1",
+    "robot0_RFJ0",
+    "robot0_LFJ4",
+    "robot0_LFJ3",
+    "robot0_LFJ2",
+    "robot0_LFJ1",
+    "robot0_LFJ0",
+    "robot0_THJ4",
+    "robot0_THJ3",
+    "robot0_THJ2",
+    "robot0_THJ1",
+    "robot0_THJ0"
+  ],
+  "closure": {
+    "steps": 96,
+    "five_together": 96,
+    "per_digit": {
+      "index": 96,
+      "middle": 96,
+      "ring": 96,
+      "little": 96,
+      "thumb": 96
+    }
+  },
+  "transfer": {
+    "steps": 648,
+    "five_together": 648,
+    "per_digit": {
+      "index": 648,
+      "middle": 648,
+      "ring": 648,
+      "little": 648,
+      "thumb": 648
+    }
+  },
+  "release_trim_mm": [
+    4.2,
+    -4.9
+  ],
+  "calibration": {
+    "fit": 36,
+    "held_out": 12,
+    "max_mm": 0.14592854440604372,
+    "rms_mm": 0.09093126101534998
+  },
+  "stop_count": 1,
+  "stop_s": 4.6,
+  "ack_s": 4.7,
+  "zero_setpoint_s": 5.3,
+  "fresh_mm": [
+    [
+      813.7286155625027,
+      6.27148908160448
+    ],
+    [
+      813.7916210776683,
+      6.259797850513859
+    ],
+    [
+      813.7950544467412,
+      6.300910086562766
+    ],
+    [
+      813.832173638206,
+      6.316667371921749
+    ],
+    [
+      813.832359503998,
+      6.325403638056584
+    ]
+  ],
+  "words": [
+    1,
+    338,
+    65299,
+    1
+  ],
+  "target_mm": [
+    813.8,
+    6.300000000000001,
+    94.0
+  ],
+  "preclose_mm": [
+    814.0383958816528,
+    5.998617969453335,
+    94.00001168251038
+  ],
+  "center_xy_error_mm": 0.3842703797139171,
+  "tcp_error_mm": 0.3107040258062681,
+  "proof_lift_mm": 26.072770357131958,
+  "min_transfer_lift_mm": 141.05457067489624,
+  "slip_mm": 0.17299302847589323,
+  "place_error_mm": 0.19654184520031753,
+  "final_mm": [
+    779.8724174499512,
+    -275.14931559562683,
+    94.00749951601028
+  ],
+  "upright_cos": 0.9999999590299736,
+  "success": true
+}
